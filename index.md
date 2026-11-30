@@ -8,7 +8,7 @@ description: Programas y sílabos de nuestros cursos
 
 Sílabos de nuestros cursos. Elige un programa:
 
-- 💻 **[Code 101 — Elementals](code-101/)**
+- 💻 **[Code 101 — Fundamentos del Desarrollo Web](code-101/)**
 - 💻 **[Code 201 — Fundamentals](code-201/)**
 - 💻 **[Code 301 — Professional](code-301/)**
 - 📊 **[Data 101 — Análisis de Datos](data-101/)**

@@ -1,15 +1,16 @@
 ---
 layout: default
-title: "Code 101 — Elementals"
+title: "Code 101 — Fundamentos del Desarrollo Web"
 ---
 
-# Code 101 - Elementals
+# Code 101 - Fundamentos del Desarrollo Web
 
 **Duración**: 6 semanas (54 horas)  
-**Modalidad**: Clases en vivo online (2 veces por semana, 8:00 PM - 10:30 PM)  
-**Dirigido a**: Personas adultas sin experiencia previa en programación, con habilidades digitales básicas.
+**Metodología**: b-learning (clases online en vivo + trainer asincrónico + sesión presencial)  
+**Horario**: 2 veces por semana, 8:00 PM - 10:30 PM vía Microsoft Teams  
+**Dirigido a**: Personas sin experiencia previa en programación, con habilidades digitales básicas.
 
-Este curso es tu primer paso hacia convertirte en desarrollador(a). Aprenderás cómo funciona la web moderna, cómo construir páginas accesibles con HTML y CSS, y cómo resolver problemas lógicos con JavaScript. Además, dominarás herramientas esenciales como VS Code, la terminal, GitHub y asistentes con IA como Claude y Gemini.
+Aprende cómo funciona la web moderna, cómo construir páginas accesibles con HTML y CSS, y cómo resolver problemas lógicos con JavaScript. Además, dominarás herramientas esenciales como VS Code, la terminal, GitHub y asistentes con IA como Claude y Gemini.
 
 > 🟢 No se necesitan conocimientos previos.
 
@@ -46,7 +47,3 @@ Este módulo te equipará con las herramientas esenciales que todo desarrollador
 ### ▶︎ Módulo 3: Introducción a la Programación con JavaScript
 En este módulo final, te introducirás al mundo de la programación a través de JavaScript. Aprenderás los conceptos fundamentales de la programación, desde variables y tipos de datos hasta funciones y lógica condicional. Desarrollarás tu pensamiento algorítmico y aprenderás a resolver problemas de manera estructurada, culminando en la creación de un proyecto interactivo que demostrará todas tus habilidades adquiridas.
 - _Proyecto final_: **Adivina el Número - Juego Interactivo**.
-
-
-## 📝 Cómo se evalúa
-- [Rúbrica de Code 101](assessment/)

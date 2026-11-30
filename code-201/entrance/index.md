@@ -10,7 +10,7 @@ Hay dos formas de entrar a **Code 201: Fundamentals of Software Development**.
 ## Flujo regular
 
 - Manejo básico de computadora y navegador web.
-- **Code 101: Elementals Software Development** (aprobado).
+- **Code 101: Fundamentos del Desarrollo Web** (aprobado).
 
 ## Flujo extraordinario: Examen de Admisión
 
